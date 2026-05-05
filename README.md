@@ -7,16 +7,12 @@ A pygame-based visualizer for common sorting algorithms. Watch bubble sort, inse
 - Python 3.x
 - [pygame](https://www.pygame.org/)
 
-```bash
-pip install pygame
-```
-
 ## Installation
 
 ```bash
 git clone https://github.com/M4tn/SortingAlgorithm.git
 cd SortingAlgorithm
-pip install pygame
+pip install -r requirements.txt
 ```
 
 ## Usage
